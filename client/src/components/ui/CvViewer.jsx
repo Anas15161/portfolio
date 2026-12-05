@@ -11,7 +11,7 @@ const CvViewer = ({ isOpen, onClose }) => {
   // Déterminer la source de l'iframe (native sur localhost, Google Docs Viewer en production pour bypasser le service worker et supporter mobile)
   const isLocalhost = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
   const iframeSrc = isLocalhost 
-    ? `${cvPath}?v=1.1#toolbar=0&navpanes=0` 
+    ? `${cvPath}?v=1.2#toolbar=0&navpanes=0` 
     : `https://docs.google.com/gview?url=${encodeURIComponent(window.location.origin + cvPath)}&embedded=true`;
 
   return (
@@ -44,7 +44,7 @@ const CvViewer = ({ isOpen, onClose }) => {
               </div>
               <div className="flex items-center gap-3">
                 <a 
-                  href={`${cvPath}?v=1.1`}
+                  href={`${cvPath}?v=1.2`}
                   download="Anas_Haddou_CV_ATS.pdf"
                   className="flex items-center gap-2 px-4 py-2 bg-accent1/10 hover:bg-accent1 text-accent1 hover:text-black transition-colors rounded-lg font-bold text-sm border border-accent1/30"
                 >
@@ -71,7 +71,7 @@ const CvViewer = ({ isOpen, onClose }) => {
                   {language === 'fr' 
                     ? 'Votre navigateur ne supporte pas la lecture de PDF.' 
                     : 'Your browser does not support PDF viewing.'}
-                  <a href={`${cvPath}?v=1.1`} className="text-accent1 underline ml-2">Télécharger le PDF</a>
+                  <a href={`${cvPath}?v=1.2`} className="text-accent1 underline ml-2">Télécharger le PDF</a>
                 </p>
               </iframe>
             </div>
