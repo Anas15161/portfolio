@@ -37,7 +37,7 @@ const Skills = () => {
           })}
 
           {/* Section Langues */}
-          <div className="glass p-6 rounded-xl border border-gray-800/50 hover:border-accent2/50 transition-colors relative overflow-hidden group">
+          <div className="md:col-span-2 lg:col-span-3 glass p-6 rounded-xl border border-gray-800/50 hover:border-accent2/50 transition-colors relative overflow-hidden group">
             <div className="absolute inset-0 bg-gradient-to-br from-accent2/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
             <div className="flex items-center gap-3 mb-6">
                <div className="p-2 bg-accent2/10 text-accent2 rounded-lg">
@@ -45,7 +45,7 @@ const Skills = () => {
                </div>
                <h3 className="text-xl font-bold">{language === 'fr' ? 'Langues' : 'Languages'}</h3>
             </div>
-            <div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {languagesData.map((lang, i) => (
                 <SkillBar key={i} name={lang.name[language] || lang.name} level={lang.level} color={lang.color} />
               ))}

@@ -143,7 +143,7 @@ const Hero = () => {
           {/* Double content for infinite scrolling effect */}
           {[...Array(2)].map((_, i) => (
             <div key={i} className="flex items-center justify-around min-w-full gap-12 px-12">
-              {['React', 'Node.js', 'Python', 'TailwindCSS', 'Docker', 'PostgreSQL', 'MongoDB', 'Git', 'Agile'].map((tech, idx) => (
+              {['Apache Spark', 'Apache Iceberg', 'DuckDB', 'Polars', 'Python', 'FastAPI', 'Spring Boot', 'React', 'PostgreSQL', 'Docker'].map((tech, idx) => (
                 <span key={idx} className="text-gray-400 font-mono text-sm tracking-wider uppercase flex items-center gap-2 hover:text-accent1 transition-colors cursor-default">
                   <span className="text-accent2">•</span> {tech}
                 </span>

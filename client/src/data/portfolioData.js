@@ -1,5 +1,5 @@
 // /home/anas/Desktop/portefolio/portfolio/client/src/data/portfolioData.js
-import { Code, Layers, Database, Terminal, Brain, MonitorSmartphone, Server, CloudCog } from 'lucide-react';
+import { Code, Layers, Database, Terminal, Brain, MonitorSmartphone, Server, CloudCog, Workflow, DatabaseZap, BarChart3 } from 'lucide-react';
 
 export const personalInfo = {
   name: "Anas Haddou",
@@ -17,29 +17,56 @@ export const personalInfo = {
 
 export const skillsData = [
   {
+    category: { fr: "Data Engineering & Big Data", en: "Data Engineering & Big Data" },
+    icon: Workflow,
+    skills: [
+      { name: "Apache Spark / PySpark", level: 65 },
+      { name: "Data Lakehouse (Médaillon)", level: 64 },
+      { name: "Kimball / SCD 1/2/3 / ETL", level: 62 },
+      { name: "Polars / DuckDB", level: 62 },
+      { name: "Apache Iceberg", level: 60 },
+      { name: "CDC (Change Data Capture)", level: 60 },
+      { name: "MinIO (S3)", level: 58 }
+    ]
+  },
+  {
+    category: { fr: "Data Science & ML", en: "Data Science & ML" },
+    icon: Brain,
+    skills: [
+      { name: "Pandas / NumPy", level: 65 },
+      { name: "Jupyter Notebook", level: 65 },
+      { name: "EDA & Feature Engineering", level: 64 },
+      { name: "Scikit-learn", level: 62 },
+      { name: "Matplotlib / Seaborn", level: 62 },
+      { name: "XGBoost", level: 60 },
+      { name: "SMOTEENN / Validation croisée", level: 60 }
+    ]
+  },
+  {
     category: { fr: "Langages", en: "Languages" },
     icon: Code,
     skills: [
       { name: "Java", level: 70 },
       { name: "JavaScript", level: 70 },
-      { name: "SQL", level: 68 },
-      { name: "Python", level: 65 },
+      { name: "SQL", level: 70 },
+      { name: "Python", level: 68 },
       { name: "PHP", level: 65 },
       { name: "C#", level: 50 },
       { name: "Dart", level: 48 }
     ]
   },
   {
-    category: { fr: "Frameworks", en: "Frameworks" },
+    category: { fr: "Frameworks & API", en: "Frameworks & APIs" },
     icon: Layers,
     skills: [
       { name: "React", level: 68 },
       { name: "Laravel", level: 68 },
       { name: "Tailwind CSS", level: 68 },
-      { name: "Spring Boot", level: 62 },
+      { name: "Spring Boot", level: 64 },
+      { name: "FastAPI / Flask", level: 62 },
+      { name: "Node.js / Express", level: 62 },
       { name: "Jakarta EE", level: 60 },
-      { name: "Django", level: 58 },
-      { name: "Flutter", level: 50 }
+      { name: "Django", level: 58 }
     ]
   },
   {
@@ -47,10 +74,12 @@ export const skillsData = [
     icon: Database,
     skills: [
       { name: "MySQL", level: 70 },
-      { name: "PostgreSQL", level: 62 },
+      { name: "PostgreSQL", level: 65 },
       { name: "Eloquent ORM", level: 62 },
       { name: "Oracle / PL/SQL", level: 60 },
-      { name: "JPA / Hibernate", level: 60 }
+      { name: "DuckDB", level: 60 },
+      { name: "JPA / Hibernate", level: 60 },
+      { name: "Redis", level: 58 }
     ]
   },
   {
@@ -58,24 +87,12 @@ export const skillsData = [
     icon: Terminal,
     skills: [
       { name: "Git / GitHub", level: 75 },
-      { name: "Linux", level: 65 },
+      { name: "Linux (Ubuntu, Debian)", level: 65 },
       { name: "Jira / Trello", level: 65 },
-      { name: "Docker", level: 60 },
-      { name: "GitHub Actions", level: 58 },
-      { name: "SonarQube", level: 52 },
-      { name: "Burp Suite", level: 48 }
-    ]
-  },
-  {
-    category: { fr: "IA & Data", en: "AI & Data" },
-    icon: Brain,
-    skills: [
-      { name: "Jupyter Notebook", level: 65 },
-      { name: "Pandas / NumPy", level: 62 },
-      { name: "Google AI Studio", level: 62 },
-      { name: "Scikit-learn", level: 58 },
-      { name: "Gemini CLI", level: 58 },
-      { name: "NotebookLM", level: 58 }
+      { name: "Docker / Docker Compose", level: 64 },
+      { name: "GitHub Actions (CI/CD)", level: 60 },
+      { name: "LaTeX", level: 60 },
+      { name: "Keycloak", level: 56 }
     ]
   }
 ];
@@ -522,40 +539,58 @@ export const languagesData = [
 
 export const servicesData = [
   {
-    icon: MonitorSmartphone,
-    title: { fr: "Développement Frontend", en: "Frontend Development" },
+    icon: DatabaseZap,
+    title: { fr: "Data Engineering & Lakehouse", en: "Data Engineering & Lakehouse" },
     description: {
-      fr: "Création d'interfaces utilisateur modernes, responsives et animées avec React, Tailwind CSS et Framer Motion.",
-      en: "Creation of modern, responsive, and animated user interfaces with React, Tailwind CSS, and Framer Motion."
+      fr: "Conception de pipelines ETL/ELT, architectures Data Lakehouse (Bronze/Silver/Gold), gestion CDC, modélisation dimensionnelle Kimball (SCD 1/2/3) et traitement distribué.",
+      en: "Design of ETL/ELT pipelines, Data Lakehouse architectures (Bronze/Silver/Gold), CDC handling, Kimball dimensional modeling (SCD 1/2/3), and distributed processing."
     },
-    tech: ["React", "Tailwind CSS", "Framer Motion", "JavaScript"]
+    tech: ["Apache Spark", "Apache Iceberg", "DuckDB", "Polars"]
+  },
+  {
+    icon: BarChart3,
+    title: { fr: "Data Science & Machine Learning", en: "Data Science & Machine Learning" },
+    description: {
+      fr: "Analyse exploratoire (EDA), feature engineering sans fuite de données, entraînement de modèles prédictifs (Scikit-Learn, XGBoost) et exposition via API.",
+      en: "Exploratory Data Analysis (EDA), leakage-free feature engineering, predictive model training (Scikit-Learn, XGBoost), and API deployment."
+    },
+    tech: ["Python", "Scikit-Learn", "XGBoost", "FastAPI"]
+  },
+  {
+    icon: Database,
+    title: { fr: "Modélisation & Bases de Données", en: "Data Modeling & Databases" },
+    description: {
+      fr: "Architecture relationnelle et analytique, optimisation de requêtes SQL, caching in-memory et stockage objet compatible S3.",
+      en: "Relational and analytical database architecture, SQL query optimization, in-memory caching, and S3-compatible object storage."
+    },
+    tech: ["PostgreSQL", "MySQL", "Oracle PL/SQL", "Redis"]
   },
   {
     icon: Server,
     title: { fr: "Développement Backend & API", en: "Backend & API Development" },
     description: {
-      fr: "Conception d'APIs RESTful robustes, sécurisées et scalables avec Node.js, Express ou Laravel.",
-      en: "Design of robust, secure, and scalable RESTful APIs with Node.js, Express, or Laravel."
+      fr: "Conception d'APIs RESTful robustes, sécurisées et scalables avec Spring Boot, FastAPI, Node.js ou Laravel, incluant authentification SSO.",
+      en: "Design of robust, secure, and scalable RESTful APIs with Spring Boot, FastAPI, Node.js, or Laravel, including SSO authentication."
     },
-    tech: ["Laravel", "Node.js", "REST API", "Microservices"]
+    tech: ["Spring Boot", "FastAPI", "Laravel", "Keycloak"]
   },
   {
-    icon: Database,
-    title: { fr: "Modélisation de Données", en: "Data Modeling" },
+    icon: MonitorSmartphone,
+    title: { fr: "Développement Frontend", en: "Frontend Development" },
     description: {
-      fr: "Architecture, optimisation et requêtage avancé sur des bases de données SQL (MySQL, Oracle) et NoSQL.",
-      en: "Architecture, optimization, and advanced querying on SQL (MySQL, Oracle) and NoSQL databases."
+      fr: "Création de tableaux de bord analytiques et d'interfaces utilisateur modernes, responsives et animées avec React et Tailwind CSS.",
+      en: "Creation of analytical dashboards and modern, responsive, animated user interfaces with React and Tailwind CSS."
     },
-    tech: ["MySQL", "Oracle", "PostgreSQL", "Eloquent ORM"]
+    tech: ["React", "Tailwind CSS", "Framer Motion", "JavaScript"]
   },
   {
     icon: CloudCog,
     title: { fr: "Intégration & DevOps", en: "Integration & DevOps" },
     description: {
-      fr: "Mise en place de pipelines CI/CD, conteneurisation avec Docker et respect des bonnes pratiques agiles.",
-      en: "Implementation of CI/CD pipelines, containerization with Docker, and adherence to agile best practices."
+      fr: "Mise en place de pipelines CI/CD automatisés, conteneurisation multi-services avec Docker Compose et respect des pratiques Agiles.",
+      en: "Setup of automated CI/CD pipelines, multi-service containerization with Docker Compose, and adherence to Agile practices."
     },
-    tech: ["Docker", "GitHub Actions", "SonarQube", "Agile/Scrum"]
+    tech: ["Docker Compose", "GitHub Actions", "Linux", "Agile/Scrum"]
   }
 ];
 

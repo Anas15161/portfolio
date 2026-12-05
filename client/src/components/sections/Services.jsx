@@ -109,8 +109,8 @@ const Services = () => {
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto">
             {language === 'fr' 
-              ? "Des solutions sur mesure de la conception de la base de données jusqu'à l'interface utilisateur."
-              : "Tailored solutions from database design to user interface."}
+              ? "Des solutions de bout en bout, de l'ingestion et modélisation des données jusqu'au déploiement applicatif."
+              : "End-to-end solutions, from data ingestion and modeling to application deployment."}
           </p>
         </div>
 
