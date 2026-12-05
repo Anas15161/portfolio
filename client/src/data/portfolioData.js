@@ -20,62 +20,62 @@ export const skillsData = [
     category: { fr: "Langages", en: "Languages" },
     icon: Code,
     skills: [
-      { name: "Java", level: 82 },
-      { name: "JavaScript", level: 80 },
-      { name: "SQL", level: 78 },
-      { name: "Python", level: 72 },
-      { name: "C#", level: 62 },
-      { name: "PHP", level: 60 },
-      { name: "Dart", level: 55 }
+      { name: "Java", level: 70 },
+      { name: "JavaScript", level: 70 },
+      { name: "SQL", level: 68 },
+      { name: "Python", level: 65 },
+      { name: "PHP", level: 65 },
+      { name: "C#", level: 50 },
+      { name: "Dart", level: 48 }
     ]
   },
   {
     category: { fr: "Frameworks", en: "Frameworks" },
     icon: Layers,
     skills: [
-      { name: "Spring Boot", level: 80 },
-      { name: "React", level: 76 },
-      { name: "Jakarta EE", level: 75 },
-      { name: "Tailwind CSS", level: 72 },
-      { name: "Laravel", level: 65 },
-      { name: "Django", level: 55 },
-      { name: "Flutter", level: 52 }
+      { name: "React", level: 68 },
+      { name: "Laravel", level: 68 },
+      { name: "Tailwind CSS", level: 68 },
+      { name: "Spring Boot", level: 62 },
+      { name: "Jakarta EE", level: 60 },
+      { name: "Django", level: 58 },
+      { name: "Flutter", level: 50 }
     ]
   },
   {
     category: { fr: "Bases de données", en: "Databases" },
     icon: Database,
     skills: [
-      { name: "PostgreSQL", level: 78 },
-      { name: "MySQL", level: 75 },
-      { name: "Oracle / PL/SQL", level: 72 },
-      { name: "JPA / Hibernate", level: 72 },
-      { name: "Eloquent ORM", level: 60 }
+      { name: "MySQL", level: 70 },
+      { name: "PostgreSQL", level: 62 },
+      { name: "Eloquent ORM", level: 62 },
+      { name: "Oracle / PL/SQL", level: 60 },
+      { name: "JPA / Hibernate", level: 60 }
     ]
   },
   {
     category: { fr: "DevOps & Outils", en: "DevOps & Tools" },
     icon: Terminal,
     skills: [
-      { name: "Git / GitHub", level: 85 },
-      { name: "Docker", level: 68 },
-      { name: "GitHub Actions", level: 65 },
-      { name: "SonarQube", level: 62 },
-      { name: "Jira / Trello", level: 75 },
-      { name: "Linux", level: 78 },
-      { name: "Burp Suite", level: 58 }
+      { name: "Git / GitHub", level: 75 },
+      { name: "Linux", level: 65 },
+      { name: "Jira / Trello", level: 65 },
+      { name: "Docker", level: 60 },
+      { name: "GitHub Actions", level: 58 },
+      { name: "SonarQube", level: 52 },
+      { name: "Burp Suite", level: 48 }
     ]
   },
   {
     category: { fr: "IA & Data", en: "AI & Data" },
     icon: Brain,
     skills: [
-      { name: "Jupyter Notebook", level: 72 },
-      { name: "Pandas / NumPy", level: 68 },
-      { name: "Scikit-learn", level: 62 },
-      { name: "Google AI Studio", level: 72 },
-      { name: "Gemini CLI", level: 68 },
-      { name: "NotebookLM", level: 65 }
+      { name: "Jupyter Notebook", level: 65 },
+      { name: "Pandas / NumPy", level: 62 },
+      { name: "Google AI Studio", level: 62 },
+      { name: "Scikit-learn", level: 58 },
+      { name: "Gemini CLI", level: 58 },
+      { name: "NotebookLM", level: 58 }
     ]
   }
 ];
