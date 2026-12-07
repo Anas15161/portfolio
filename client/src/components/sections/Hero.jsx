@@ -1,13 +1,28 @@
+import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Github, Linkedin, Download, ArrowRight } from 'lucide-react';
 import { personalInfo } from '../../data/portfolioData';
 import { useTypewriter } from '../../hooks/useTypewriter';
 import { useLanguage } from '../../contexts/LanguageContext';
-import ParticleBackground from '../ui/ParticleBackground';
 
 const Hero = () => {
   const { language, t } = useLanguage();
   const typedTitle = useTypewriter(personalInfo.title, 60);
+  const videoRef = useRef(null);
+  const [videoReady, setVideoReady] = useState(false);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    if (motionQuery.matches) {
+      video.pause();
+      return;
+    }
+
+    video.play().catch(() => {});
+  }, []);
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -27,16 +42,41 @@ const Hero = () => {
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center pt-20 pb-24">
       
-      {/* Background Glows & Particles */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute top-[20%] left-[10%] w-72 h-72 bg-accent1/20 rounded-full blur-[120px]"></div>
-        <div className="absolute bottom-[20%] right-[10%] w-96 h-96 bg-accent2/20 rounded-full blur-[150px]"></div>
-        <ParticleBackground />
+      {/* Video Background & Ambient Overlays */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none bg-background">
+        <img
+          src="/hero-data-poster.jpg"
+          alt=""
+          aria-hidden="true"
+          className="absolute inset-0 w-full h-full object-cover object-center opacity-55 scale-[1.02]"
+        />
+        <video
+          ref={videoRef}
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="auto"
+          poster="/hero-data-poster.jpg"
+          aria-hidden="true"
+          onCanPlay={() => setVideoReady(true)}
+          className={`absolute inset-0 w-full h-full object-cover object-center scale-[1.02] transition-opacity duration-1000 ${
+            videoReady ? 'opacity-65' : 'opacity-0'
+          }`}
+        >
+          <source src="/hero-data-bg.mp4" type="video/mp4" />
+        </video>
+
+        {/* Readability & Seamless Edge-Blending Scrims */}
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(10,10,10,0.4)_0%,rgba(10,10,10,0.82)_100%)]"></div>
+        <div className="absolute inset-0 bg-gradient-to-b from-background/80 via-transparent to-background"></div>
+        <div className="absolute top-[20%] left-[10%] w-72 h-72 bg-accent1/15 rounded-full blur-[120px]"></div>
+        <div className="absolute bottom-[20%] right-[10%] w-96 h-96 bg-accent2/15 rounded-full blur-[150px]"></div>
       </div>
 
       <div className="container mx-auto px-6 lg:px-12 relative z-10">
         <motion.div 
-          className="max-w-4xl mx-auto text-center glass p-12 rounded-3xl border border-gray-800/50 shadow-2xl relative"
+          className="max-w-4xl mx-auto text-center glass !bg-background/55 p-12 rounded-3xl border border-gray-800/60 shadow-2xl relative"
           variants={containerVariants}
           initial="hidden"
           animate="visible"
