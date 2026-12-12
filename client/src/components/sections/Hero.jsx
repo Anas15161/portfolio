@@ -152,7 +152,25 @@ const Hero = () => {
               </button>
               
               {/* Dropdown Menu */}
-              <div className="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-56 bg-card border border-gray-700 rounded-xl shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 flex flex-col overflow-hidden z-50 text-left">
+              <div className="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-64 bg-card border border-gray-700 rounded-xl shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 flex flex-col overflow-hidden z-50 text-left">
+                <a 
+                  href="/CV_Anas_Haddou_Data_Engineering.pdf" 
+                  download="Anas_Haddou_CV_Data_Engineering.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-4 py-3 text-white hover:bg-gray-800 hover:text-accent1 transition-colors text-sm font-medium border-b border-gray-700 block"
+                >
+                  {t('dataEngineeringCV')}
+                </a>
+                <a 
+                  href="/CV_Anas_Haddou_Data_Science_ML.pdf" 
+                  download="Anas_Haddou_CV_Data_Science_ML.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-4 py-3 text-white hover:bg-gray-800 hover:text-accent2 transition-colors text-sm font-medium border-b border-gray-700 block"
+                >
+                  {t('dataScienceCV')}
+                </a>
                 <a 
                   href="/CV.pdf" 
                   download="Anas_Haddou_CV_Design.pdf"
