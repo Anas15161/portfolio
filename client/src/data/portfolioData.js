@@ -99,6 +99,16 @@ export const skillsData = [
 
 export const experienceData = [
   {
+    period: { fr: "Août–Oct. 2026", en: "Aug–Oct. 2026" },
+    role: { fr: "Développeur Full Stack — Projet IncidentFlow (ITIL)", en: "Full Stack Developer — IncidentFlow Project (ITIL)" },
+    company: "Netmar",
+    description: {
+      fr: "Conception d'une plateforme de gestion d'incidents ITIL avec KPI analytiques et vues Kanban. Backend Spring Boot et PostgreSQL, cache Redis et authentification Keycloak ; frontend React 18 et architecture entièrement conteneurisée avec Docker.",
+      en: "Designed an ITIL incident management platform featuring analytical KPIs and Kanban views. Spring Boot and PostgreSQL backend, Redis caching, and Keycloak authentication; React 18 frontend with a fully Docker-containerized architecture."
+    },
+    stack: ["Spring Boot", "PostgreSQL", "Redis", "Keycloak", "React 18", "Docker"]
+  },
+  {
     period: { fr: "Mai–Juil. 2025", en: "May–Jul. 2025" },
     role: { fr: "Assistant Doc & Dév. Back-End — PFE", en: "Doc Assistant & Back-End Dev — Final Year Project" },
     company: "SUP MTI · Rabat | LaM3alam.ma",
