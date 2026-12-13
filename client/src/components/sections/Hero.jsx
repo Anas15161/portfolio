@@ -227,23 +227,6 @@ const Hero = () => {
                     <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-background/85 via-background/25 to-transparent z-20 pointer-events-none"></div>
                   </div>
                 </div>
-
-                {/* Floating Glass Badges */}
-                <motion.div
-                  animate={{ y: [0, -8, 0] }}
-                  transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-                  className="absolute -top-4 -right-3 sm:-right-6 glass !bg-background/80 px-3.5 py-2 rounded-full border border-accent1/40 text-xs font-bold text-accent1 flex items-center gap-2 z-30 shadow-[0_0_20px_rgba(0,245,255,0.2)] backdrop-blur-md"
-                >
-                  🚀 {language === 'fr' ? 'Data & IA' : 'Data & AI'}
-                </motion.div>
-
-                <motion.div
-                  animate={{ y: [0, 8, 0] }}
-                  transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1 }}
-                  className="absolute bottom-5 -left-3 sm:-left-6 glass !bg-background/80 px-3.5 py-2 rounded-full border border-accent2/40 text-xs font-bold text-white flex items-center gap-2 z-30 shadow-[0_0_20px_rgba(124,58,237,0.25)] backdrop-blur-md"
-                >
-                  <img src="/emg.png" alt="EMG Logo" className="w-4 h-4 object-contain" /> EMG Rabat
-                </motion.div>
               </div>
             </motion.div>
           </div>
