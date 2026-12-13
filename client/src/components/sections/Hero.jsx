@@ -74,7 +74,7 @@ const Hero = () => {
         <div className="absolute bottom-[20%] right-[10%] w-96 h-96 bg-accent2/15 rounded-full blur-[150px]"></div>
       </div>
 
-      <div className="container mx-auto px-6 lg:px-12 relative z-10">
+      <div className="container mx-auto px-6 lg:px-12 relative z-30">
         <motion.div 
           className="max-w-4xl mx-auto text-center glass !bg-background/55 p-12 rounded-3xl border border-gray-800/60 shadow-2xl relative"
           variants={containerVariants}
@@ -152,43 +152,45 @@ const Hero = () => {
               </button>
               
               {/* Dropdown Menu */}
-              <div className="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-64 bg-card border border-gray-700 rounded-xl shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 flex flex-col overflow-hidden z-50 text-left">
-                <a 
-                  href="/CV_Anas_Haddou_Data_Engineering.pdf" 
-                  download="Anas_Haddou_CV_Data_Engineering.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="px-4 py-3 text-white hover:bg-gray-800 hover:text-accent1 transition-colors text-sm font-medium border-b border-gray-700 block"
-                >
-                  {t('dataEngineeringCV')}
-                </a>
-                <a 
-                  href="/CV_Anas_Haddou_Data_Science_ML.pdf" 
-                  download="Anas_Haddou_CV_Data_Science_ML.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="px-4 py-3 text-white hover:bg-gray-800 hover:text-accent2 transition-colors text-sm font-medium border-b border-gray-700 block"
-                >
-                  {t('dataScienceCV')}
-                </a>
-                <a 
-                  href="/CV.pdf" 
-                  download="Anas_Haddou_CV_Design.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="px-4 py-3 text-white hover:bg-gray-800 hover:text-accent1 transition-colors text-sm font-medium border-b border-gray-700 block"
-                >
-                  {t('standardCV')}
-                </a>
-                <a 
-                  href="/CV_Anas_Haddou_ATS-1.pdf" 
-                  download="Anas_Haddou_CV_ATS.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="px-4 py-3 text-white hover:bg-gray-800 hover:text-accent2 transition-colors text-sm font-medium block"
-                >
-                  {t('atsCV')}
-                </a>
+              <div className="absolute top-full left-1/2 -translate-x-1/2 pt-2 w-64 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
+                <div className="bg-card/95 backdrop-blur-xl border border-gray-700 rounded-xl shadow-2xl flex flex-col overflow-hidden text-left">
+                  <a 
+                    href="/CV_Anas_Haddou_Data_Engineering.pdf" 
+                    download="Anas_Haddou_CV_Data_Engineering.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-4 py-3 text-white hover:bg-gray-800 hover:text-accent1 transition-colors text-sm font-medium border-b border-gray-700 block"
+                  >
+                    {t('dataEngineeringCV')}
+                  </a>
+                  <a 
+                    href="/CV_Anas_Haddou_Data_Science_ML.pdf" 
+                    download="Anas_Haddou_CV_Data_Science_ML.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-4 py-3 text-white hover:bg-gray-800 hover:text-accent2 transition-colors text-sm font-medium border-b border-gray-700 block"
+                  >
+                    {t('dataScienceCV')}
+                  </a>
+                  <a 
+                    href="/CV.pdf" 
+                    download="Anas_Haddou_CV_Design.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-4 py-3 text-white hover:bg-gray-800 hover:text-accent1 transition-colors text-sm font-medium border-b border-gray-700 block"
+                  >
+                    {t('standardCV')}
+                  </a>
+                  <a 
+                    href="/CV_Anas_Haddou_ATS-1.pdf" 
+                    download="Anas_Haddou_CV_ATS.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-4 py-3 text-white hover:bg-gray-800 hover:text-accent2 transition-colors text-sm font-medium block"
+                  >
+                    {t('atsCV')}
+                  </a>
+                </div>
               </div>
             </div>
           </motion.div>
