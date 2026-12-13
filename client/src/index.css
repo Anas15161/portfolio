@@ -65,6 +65,39 @@
     -ms-overflow-style: none;
     scrollbar-width: none;
   }
+
+  .neon-border-spin {
+    background: conic-gradient(
+      from 0deg,
+      transparent 0deg,
+      transparent 55deg,
+      rgb(var(--accent1)) 95deg,
+      rgba(255, 255, 255, 0.9) 110deg,
+      rgb(var(--accent1) / 0.3) 130deg,
+      transparent 175deg,
+      transparent 235deg,
+      rgb(var(--accent2)) 275deg,
+      rgba(255, 255, 255, 0.8) 290deg,
+      rgb(var(--accent2) / 0.3) 310deg,
+      transparent 355deg
+    );
+    animation: neon-orbit 5.5s linear infinite;
+  }
+
+  @keyframes neon-orbit {
+    from {
+      transform: translate(-50%, -50%) rotate(0deg);
+    }
+    to {
+      transform: translate(-50%, -50%) rotate(360deg);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .neon-border-spin {
+      animation: none;
+    }
+  }
 }
 
 /* Custom Scrollbar */

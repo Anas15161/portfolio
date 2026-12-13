@@ -205,12 +205,15 @@ const Hero = () => {
               className="lg:col-span-5 flex justify-center order-1 lg:order-2"
             >
               <div className="relative w-64 sm:w-72 md:w-80 group">
-                {/* Ambient Halo */}
-                <div className="absolute -inset-3 rounded-[2.2rem] bg-gradient-to-tr from-accent1/35 via-transparent to-accent2/35 blur-2xl opacity-70 group-hover:opacity-100 transition-opacity duration-700"></div>
+                {/* Ambient Circulating Neon Glow */}
+                <div className="absolute -inset-2 rounded-[2.25rem] overflow-hidden blur-xl opacity-55 group-hover:opacity-85 transition-opacity duration-700 pointer-events-none">
+                  <div className="neon-border-spin absolute top-1/2 left-1/2 w-[200%] aspect-square"></div>
+                </div>
 
-                {/* Gradient Frame */}
-                <div className="relative p-[1.5px] rounded-[2rem] bg-gradient-to-br from-accent1/70 via-gray-600/40 to-accent2/70 shadow-[0_20px_50px_rgba(0,0,0,0.65)]">
-                  <div className="relative aspect-[4/5] w-full rounded-[calc(2rem-1.5px)] overflow-hidden bg-gradient-to-b from-[#0e1420] via-[#0a0f18] to-[#120e24]">
+                {/* Circulating Neon Border Frame */}
+                <div className="relative p-[2px] rounded-[2rem] overflow-hidden bg-gray-800/70 shadow-[0_20px_50px_rgba(0,0,0,0.65)]">
+                  <div className="neon-border-spin absolute top-1/2 left-1/2 w-[200%] aspect-square pointer-events-none"></div>
+                  <div className="relative z-10 aspect-[4/5] w-full rounded-[calc(2rem-2px)] overflow-hidden bg-gradient-to-b from-[#0e1420] via-[#0a0f18] to-[#120e24]">
                     {/* Subtle Grid & Studio Light */}
                     <div className="absolute inset-0 bg-grid-pattern opacity-35"></div>
                     <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-48 h-48 rounded-full bg-accent1/20 blur-3xl"></div>
