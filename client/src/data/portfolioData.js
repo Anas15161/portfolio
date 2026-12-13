@@ -487,7 +487,7 @@ export const projectsData = [
 export const educationData = [
   {
     school: "EMG Rabat",
-    degree: { fr: "Cycle Ingénieur Génie Informatique BAC+4", en: "Software Engineering Degree BAC+4" },
+    degree: { fr: "Cycle Ingénieur Génie Informatique BAC+5", en: "Software Engineering Degree BAC+5" },
     period: { fr: "2025–Présent", en: "2025–Present" },
     location: "Rabat, Maroc",
     description: {

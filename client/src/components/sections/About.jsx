@@ -40,7 +40,7 @@ const About = () => {
             <div className="glass p-6 rounded-2xl border border-gray-800/50 text-center relative overflow-hidden group hover:-translate-y-2 transition-transform duration-300">
               <div className="absolute inset-0 bg-gradient-to-br from-accent2/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               <div className="text-4xl md:text-5xl font-black text-accent2 mb-2 relative z-10 drop-shadow-lg">
-                <CountUp end={2} duration={2.5} enableScrollSpy />
+                <CountUp end={3} duration={2.5} enableScrollSpy />
               </div>
               <div className="text-sm font-bold tracking-wider uppercase text-gray-400 relative z-10 group-hover:text-white transition-colors">{language === 'fr' ? 'Stages' : 'Internships'}</div>
             </div>
